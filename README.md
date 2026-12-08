@@ -1,5 +1,5 @@
-# NARRAGE-USC 1.0 — candidato a publicación
+# NARRAGE-USC 1.0.1
 
-Subir el contenido de esta carpeta a la raíz del repositorio narrage-usc.github.io. GitHub Pages: Deploy from a branch, main, / (root).
+Actualización de 8 de diciembre de 2026: perfil bilingüe de Lucía Vieites Cabada, acreditación Colección ABANCA, dimensiones de imágenes y textos alternativos redundantes no interactivos.
 
-No publicar hasta confirmar permisos gráficos y activar el correo institucional. El correo sigue marcado como pendiente. Si cambia el dominio, actualizar canonical, hreflang, Open Graph, sitemap y robots.
+GitHub Pages: main, / (root). Conservar el archivo de verificación de Google existente en el repositorio. El correo institucional permanece pendiente de confirmación.
